@@ -1,0 +1,9 @@
+scoring:
+  wazuh_weight: 0.4
+  intel_weight: 0.6
+  vt_points_per_engine: 5
+  thresholds:
+    medium: 40
+    high: 70
+notifications:
+  min_score: 0 

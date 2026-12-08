@@ -22,13 +22,10 @@ async def check_ip(ip: str) -> dict:
     response.raise_for_status()
     data = response.json()["data"]
 
-    # TODO 3: return a SMALL dict with just the fields you picked in Stage 1.
-    #         Use your own clear key names, e.g. "abuse_score" instead of
-    #         AbuseIPDB's "abuseConfidenceScore".
     return {
-        "IP": ip,
-        "Absue Confidences Score": data.get("abuseConfidenceScore"),
-        "Domain": data.get("domain"),
-        "Hostname" : data.get("hostnames"),
-        "Country" : data.get("countryCode")    
-        }
+        "ip": ip,
+        "abuse_score": data.get("abuseConfidenceScore"),
+        "country": data.get("countryCode"),
+        "domain": data.get("domain"),
+        "hostnames": data.get("hostnames"),
+    }
