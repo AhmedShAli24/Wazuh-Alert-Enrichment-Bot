@@ -10,8 +10,6 @@ def is_public_ip(ip: str) -> bool:
         return False
 
     
-
-
 def extract_iocs(alert: dict) -> dict:
     """Pull IPs and file hashes out of a Wazuh alert."""
     ips = []
